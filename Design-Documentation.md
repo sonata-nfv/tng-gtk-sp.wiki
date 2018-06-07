@@ -58,3 +58,17 @@ With this commmand we `migrate` our database:
 ```shell
 $ bundle exec rake db:migrate
 ```
+```shell
+$ bundle exec rake db:migrate
+== 20180607095741 EnableUuidExtension: migrating ==============================
+-- enable_extension("uuid-ossp")
+   -> 0.0377s
+-- enable_extension("pgcrypto")
+   -> 0.0129s
+== 20180607095741 EnableUuidExtension: migrated (0.0680s) =====================
+
+== 20180607095856 CreateRequests: migrating ===================================
+-- create_table(:requests, {:id=>:uuid})
+   -> 0.0069s
+== 20180607095856 CreateRequests: migrated (0.0071s) ==========================
+```
