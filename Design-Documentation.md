@@ -13,3 +13,34 @@ class CreateRequests < ActiveRecord::Migration[5.2]
   end
 end
 ```
+To serve our needs we need the following `requests` table:
+
+```ruby
+class CreateRequests < ActiveRecord::Migration[5.2]
+  def change
+    enable_extension 'uuid-ossp'
+    create_table :requests, id: :uuid  do |t|
+      t.timestamps
+      t.uuid :uuid, null: false, default: 'uuid_generate_v4()'
+      t.string :status, default: 'NEW'
+      t.string :request_type, default: 'CREATE_SERVICE'
+      t.uuid :instance_uuid
+      t.string :ingress, :string
+      t.string :egress, :string
+      t.datetime :began_at, null: false
+      t.string :callback
+    end
+  end
+end
+```
+
+These fields mean the following:
+* `timestamps` just creates fields `created_at` and `updated_at`;
+* uuid :uuid, null: false, default: 'uuid_generate_v4()'
+* string :status, default: 'NEW'
+* string :request_type, default: 'CREATE_SERVICE'
+* uuid :instance_uuid
+* string :ingress, :string
+* string :egress, :string
+* datetime :began_at, null: false
+* string :callback
