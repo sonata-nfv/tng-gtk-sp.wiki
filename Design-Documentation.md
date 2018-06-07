@@ -27,10 +27,9 @@ To serve our needs we need the following `requests` table:
 ```ruby
 class CreateRequests < ActiveRecord::Migration[5.2]
   def change
-    enable_extension 'uuid-ossp'
     create_table :requests, id: :uuid  do |t|
       t.timestamps
-      t.uuid :uuid, null: false, default: 'uuid_generate_v4()'
+      t.uuid :uuid, null: false #, default: 'uuid_generate_v4()'
       t.string :status, default: 'NEW'
       t.string :request_type, default: 'CREATE_SERVICE'
       t.uuid :instance_uuid
@@ -38,7 +37,10 @@ class CreateRequests < ActiveRecord::Migration[5.2]
       t.string :egress, :string
       t.datetime :began_at, null: false
       t.string :callback
+      t.uuid :customer_uuid
+      t.uuid :sla_uuid
     end
+    #add_column :requests, :service_uuid, :uuid, default: 'uuid_generate_v4()'
   end
 end
 ```
@@ -53,6 +55,8 @@ These fields mean the following:
 * string :egress, :string
 * datetime :began_at, null: false
 * string :callback
+* uuid :customer_uuid
+* uuid :sla_uuid
 
 With this commmand we `migrate` our database:
 ```shell
@@ -60,15 +64,14 @@ $ bundle exec rake db:migrate
 ```
 ```shell
 $ bundle exec rake db:migrate
-== 20180607095741 EnableUuidExtension: migrating ==============================
--- enable_extension("uuid-ossp")
-   -> 0.0377s
--- enable_extension("pgcrypto")
-   -> 0.0129s
-== 20180607095741 EnableUuidExtension: migrated (0.0680s) =====================
+== 20180607095856 CreateRequests: reverting ===================================
+-- drop_table(:requests, {:id=>:uuid})
+   -> 0.0337s
+== 20180607095856 CreateRequests: reverted (0.0368s) ==========================
 
+MacBook-Pro-3:tng-gtk-sp jbonnet$ bundle exec rake db:migrate
 == 20180607095856 CreateRequests: migrating ===================================
 -- create_table(:requests, {:id=>:uuid})
-   -> 0.0069s
-== 20180607095856 CreateRequests: migrated (0.0071s) ==========================
+   -> 0.0183s
+== 20180607095856 CreateRequests: migrated (0.0191s) ==========================
 ```
