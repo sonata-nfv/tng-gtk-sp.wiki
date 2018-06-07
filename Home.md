@@ -5,6 +5,6 @@ In this wiki we document the 5GTANGO Service Platform-specific Gatekeeper compon
 This documentation is spread over the following pages:
 
 * Architecture
-* [Design documentation](Design Documentation)
+* [Design documentation](Design-Documentation)
 * Usage documentation
 * Other issues
