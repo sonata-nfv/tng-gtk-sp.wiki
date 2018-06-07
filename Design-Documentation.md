@@ -35,8 +35,8 @@ class CreateRequests < ActiveRecord::Migration[5.2]
       t.string :status, default: 'NEW'
       t.string :request_type, default: 'CREATE_SERVICE'
       t.uuid :instance_uuid
-      t.string :ingress, :string
-      t.string :egress, :string
+      t.string :ingresses, :string
+      t.string :egresses, :string
       t.datetime :began_at, null: false
       t.string :callback
       t.uuid :customer_uuid
@@ -53,8 +53,8 @@ These fields mean the following:
 * string :status, default: 'NEW'
 * string :request_type, default: 'CREATE_SERVICE'
 * uuid :instance_uuid
-* string :ingress, :string
-* string :egress, :string
+* string :ingresses, :string
+* string :egresses, :string
 * datetime :began_at, null: false
 * string :callback
 * uuid :customer_uuid
