@@ -44,3 +44,8 @@ These fields mean the following:
 * string :egress, :string
 * datetime :began_at, null: false
 * string :callback
+
+With this commmand we `migrate` our database:
+```shell
+$ bundle exec rake db:migrate
+```
