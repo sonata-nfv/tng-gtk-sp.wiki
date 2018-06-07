@@ -1,8 +1,17 @@
+# Migrations
+
+## Using UUIDs
+
+```shell
+$ bundle exec rake db:create_migration NAME=enable_uuid_extension
+db/migrate/20180607095741_enable_uuid_extension.rb
+```
+
 # Creating a migration
 
 ```shell
 $ bundle exec rake db:create_migration NAME=create_requests
-db/migrate/20180607082909_create_requests.rb
+db/migrate/20180607095856_create_requests.rb
 ```
 
 This file's content is a default one, like
