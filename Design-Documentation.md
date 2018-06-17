@@ -1,3 +1,4 @@
+* [Rack application](Rack-application)
 * [Unit tests](Unit-tests)
 
 # Migrations
