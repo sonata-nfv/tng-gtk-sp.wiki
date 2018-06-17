@@ -10,11 +10,11 @@ require './controllers/services_controller.rb'
 require './controllers/functions_controller.rb'
 require './models/request'
 Dir.glob('./services/*.rb').each { |file| require file }
-map('/requests') { run RequestsController } 
+map('/requests')  { run RequestsController } 
 map('/functions') { run FunctionsController } 
-map('/services') { run ServicesController } 
-map('/pings') { run PingsController }
-map('/') { run RootController }
+map('/services')  { run ServicesController } 
+map('/pings')     { run PingsController }
+map('/')          { run RootController }
 ```
 
 We have named our `rackup` configuration file `config.ru`, whicj allows us to start the service by issuing the folowing command:
