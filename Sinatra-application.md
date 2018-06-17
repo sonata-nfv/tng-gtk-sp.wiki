@@ -17,7 +17,7 @@ map('/pings')     { run PingsController }
 map('/')          { run RootController }
 ```
 
-We have named our `rackup` configuration file `config.ru`, whicj allows us to start the service by issuing the folowing command:
+We have named our `rackup` configuration file `config.ru`, which allows us to start the service by issuing the folowing command:
 
 ```shell
 $ DATABASE_URL=postgresql://postgres:sonatatest@localhost:5432/gatekeeper CATALOGUE_URL=http://pre-int-sp-ath.5gtango.eu:4011/catalogues/api/v2 bundle exec rackup
