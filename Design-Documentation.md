@@ -1,4 +1,4 @@
-* [Rack application](Rack-application)
+* [Sinatra application](Sinatra-application)
 * [Unit tests](Unit-tests)
 
 # Migrations
