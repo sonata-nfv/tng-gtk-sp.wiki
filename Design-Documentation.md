@@ -1,14 +1,10 @@
 * [Sinatra application](Sinatra-application)
+* [Using UUID keys in a PostgreSQL database](UUID-keys-in-PostgreSQL)
 * [Unit tests](Unit-tests)
 
 # Migrations
 
-## Using UUIDs
 
-```shell
-$ bundle exec rake db:create_migration NAME=enable_uuid_extension
-db/migrate/20180607095741_enable_uuid_extension.rb
-```
 
 # Creating a migration
 
