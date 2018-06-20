@@ -1,7 +1,9 @@
 This wiki page details the configuration options.
 
 # VIMs and WIMs
-Data about which VIMs and WIMs are available to the Service Platform are hidden deep on the Infrastructure Abstraction layer. This data is available asynchronusly.
+Data about which VIMs and WIMs are available to the Service Platform are hidden deep on the Infrastructure Abstraction layer. This data is available asynchronously.
+
+See issue #56.
 
 ## How do VIMs relate to WIMs?
 VIMs and WIMs have a many-to-many relationship. For example, in a **star** topology, the WIM connects to all the VIMs.
