@@ -3,5 +3,17 @@ This wiki page details the configuration options.
 # VIMs and WIMs
 Data about which VIMs and WIMs are available to the Service Platform are hidden deep on the Infrastructure Abstraction layer. This data is available asynchronusly.
 
+## How do VIMs relate to WIMs?
+VIMs and WIMs have a many-to-many relationship. For example, in a **star** topology, the WIM connects to all the VIMs.
+ 
 ## Endpoints
 
+VIMs:
+* `POST`, `GET`, `OPTIONS` `/configurations/vims/requests(/:request_id)?`
+* `POST`, `GET`, `PUT`, `DELETE`, `OPTIONS` `/configurations/vims(/:vim_id)?`
+* `POST`, `GET`, `PUT`, `DELETE`, `OPTIONS` `/configurations/vims/:vim_id/wims(/:wim_id)?`
+
+WIMs:
+* `POST`, `GET`, `OPTIONS` `/configurations/wims/requests(/:request_id)?`
+* `POST`, `GET`, `PUT`, `DELETE`, `OPTIONS` `/configurations/wims(/:wim_id)?`
+* `POST`, `GET`, `PUT`, `DELETE`, `OPTIONS` `/configurations/wims/:wim_id/vims(/:vim_id)?`
