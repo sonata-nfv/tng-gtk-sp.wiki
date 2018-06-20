@@ -29,7 +29,7 @@ class CreateRequests < ActiveRecord::Migration[5.2]
       t.datetime :began_at, null: false
       t.string :callback
       t.uuid :customer_uuid
-      t.uuid :sla_uuid
+      t.uuid :sla_id
     end
     #add_column :requests, :service_uuid, :uuid, default: 'uuid_generate_v4()'
   end
@@ -47,7 +47,7 @@ These fields mean the following:
 * datetime :began_at, null: false
 * string :callback
 * uuid :customer_uuid
-* uuid :sla_uuid
+* uuid :sla_id
 
 With this commmand we `migrate` our database:
 ```shell
