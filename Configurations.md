@@ -19,3 +19,10 @@ WIMs:
 * `POST`, `GET`, `OPTIONS` `/configurations/wims/requests(/:request_id)?`
 * `POST`, `GET`, `PUT`, `DELETE`, `OPTIONS` `/configurations/wims(/:wim_id)?`
 * `POST`, `GET`, `PUT`, `DELETE`, `OPTIONS` `/configurations/wims/:wim_id/vims(/:vim_id)?`
+
+## Infrastructure requests
+
+```shell
+$ bundle exec rake db:create_migration NAME=create_infrastructure_requests
+db/migrate/20180621144446_create_infrastructure_requests.rb
+```
