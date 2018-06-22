@@ -1,6 +1,9 @@
 This wiki page details the configuration options.
 
-# VIMs and WIMs
+# Infrastructures
+At the moment of writing, configuring infrastructures is only about configuring VIMs and WIMs, but this may change in the future, with (e.g.) the configuration of another Service Platform.
+
+## VIMs and WIMs
 Data about which VIMs and WIMs are available to the Service Platform are hidden deep on the Infrastructure Abstraction layer. This data is available asynchronously.
 
 See issue [sonata-nfv/tng-gtk-sp#56].
@@ -11,7 +14,7 @@ VIMs and WIMs have a many-to-many relationship. For example, in a **star** topol
 ## Endpoints
 
 VIMs:
-* `POST`, `GET`, `OPTIONS` `/configurations/vims/requests(/:request_id)?`
+* `POST`, `GET`, `OPTIONS` `/configurations/infrastructures/vims/requests(/:request_id)?`
 * `POST`, `GET`, `PUT`, `DELETE`, `OPTIONS` `/configurations/vims(/:vim_id)?`
 * `POST`, `GET`, `PUT`, `DELETE`, `OPTIONS` `/configurations/vims/:vim_id/wims(/:wim_id)?`
 
