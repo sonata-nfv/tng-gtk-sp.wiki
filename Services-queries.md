@@ -1,4 +1,4 @@
-This wiki page is part of the [usage documentation](usage-documentation) of the [`tng-gtk-sp](https://github.com/sonata-nfv/tng-gtk-sp) module.
+This wiki page is part of the [usage documentation](usage-documentation) of the [`tng-gtk-sp`](https://github.com/sonata-nfv/tng-gtk-sp) module.
 
 # Context
 
