@@ -1,6 +1,6 @@
 This micro-service architecture is the following:
 
-<p align="center"><img src="https://github.com/sonata-nfv/tng-gtk-vnv/wiki/images/tng-gtk-sp.png" /></p>
+<p align="center"><img src="https://github.com/sonata-nfv/tng-gtk-sp/wiki/images/tng-gtk-sp.png" /></p>
 
 The flow is the following:
 1. requests arrive at the [rack](https://rack.github.io/) web-server interface;
