@@ -9,4 +9,4 @@ This documentation is spread over the following pages:
 * [Component architecture](component-architecture);
 * [Design documentation](Design-Documentation);
 * [Usage documentation](Usage-documentation);
-* [Other issues](other-issues).
+* [Other features](other-features).
