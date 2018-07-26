@@ -11,11 +11,28 @@ The complete process is shown in the next two figures (Figures 5.7 and 5.8 from 
 
 <p align="center"><img src="https://github.com/sonata-nfv/tng-gtk-sp/wiki/images/Fig5-8_Service_instantiation_II.png" /></p>
 
+The most common request is for service instantiations. This request is usually done by a **customer** in the [Portal](https://github.com/sonata-nfv/tng-portal).
+
 # Creating a request
 A request is created by `POST`ing a service (descriptor) UUID using the command:
 ```shell
-$ curl -H 'content-type:application/json' :api_root/requests -d '{"service_uuid":":service_uuid"}'
+$ curl -H 'content-type:application/json' :api_root/requests \
+  -d '{"service_uuid":":service_uuid"}'
 ```
+
+In this `POST`, the `JSON` in the body can have a number of other parameters:
+* `request_type`: defaults to `CREATE_SERVICE`, can also be `TERMINATE_SERVICE`;
+* `ingresses`: defaults to `[]` (an empty array), that may hold the list of ingress points the customer wants the service instance to be connected to;
+
+    t.string "status", default: "NEW"
+    t.string "request_type", default: "CREATE_SERVICE"
+    t.uuid "instance_uuid"
+    t.string "ingresses", default: "[]"
+    t.string "egresses", default: "[]"
+    t.string "callback", default: ""
+    t.string "blacklist", default: "[]"
+    t.uuid "customer_uuid"
+    t.uuid "sla_id"
 
 # Querying a specific function record
 We may query a specific function record by executing the command:
