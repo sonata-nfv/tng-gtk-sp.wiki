@@ -5,7 +5,17 @@ Requests are made to the SP to make a service (or other entity in the future) ev
 
 Due to the asynchronous nature of the [MANO](https://github.com/sonata-nfv/son-mano-framework) and of the VIMs/WIMs used by it, **requesting** a change is also an asynchronous process.
 
+The complete process is shown in the next two figures (Figures 5.7 and 5.8 from the [D2.2 Architecture Design](http://5gtango.eu/documents/D22_v1.pdf) project deliverable).
+
+<p align="center"><img src="https://github.com/sonata-nfv/tng-gtk-common/wiki/images/Fig5-7_Service_instantiation_I.png" /></p>
+
+<p align="center"><img src="https://github.com/sonata-nfv/tng-gtk-common/wiki/images/Fig5-8_Service_instantiation_II.png" /></p>
+
 # Creating a request
+A request is created by `POST`ing a service (descriptor) UUID using the command:
+```shell
+$ curl -H 'content-type:application/json' :api_root/requests -d '{"service_uuid":":service_uuid"}'
+```
 
 # Querying a specific function record
 We may query a specific function record by executing the command:
