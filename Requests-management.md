@@ -1,7 +1,11 @@
 This wiki page is part of the [usage documentation](usage-documentation) of the [`tng-gtk-sp`](https://github.com/sonata-nfv/tng-gtk-sp) module.
 
 # Context
-Records are stored in the [Repository](https://github.com/sonata-nfv/tng-rep) where are created on each function (or service, see [Service records queries](service-records-queries)) instantiation.
+Requests are made to the SP to make a service (or other entity in the future) evolve in its life-cycle.
+
+Due to the asynchronous nature of the [MANO](https://github.com/sonata-nfv/son-mano-framework) and of the VIMs/WIMs used by it, **requesting** a change is also an asynchronous process.
+
+# Creating a request
 
 # Querying a specific function record
 We may query a specific function record by executing the command:
