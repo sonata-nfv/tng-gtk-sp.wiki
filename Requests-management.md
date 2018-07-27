@@ -103,5 +103,5 @@ $ http POST pre-int-sp-ath.5gtango.eu:32002/api/v3/requests uuid=e543ca9b-c95c-4
         "sla_uuid": null, 
         "status": "READY", 
         "updated_at": "2018-06-19T12:30:04.054Z", 
-        "uuid": "d795b494-d1b7-402d-b92f-c6f56614b290"
+        "service_uuid": "d795b494-d1b7-402d-b92f-c6f56614b290"
     }
