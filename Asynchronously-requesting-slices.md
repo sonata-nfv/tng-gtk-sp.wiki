@@ -5,6 +5,6 @@ In v4.0, requesting a **network slice instance** is a **synchronous** process, e
 The currently used API is the following:
 
 ```shell
-$ curl 
+$ curl -X POST <base_url>/api/v3/slices 
 ```
 
