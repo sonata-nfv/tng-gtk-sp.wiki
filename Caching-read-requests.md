@@ -1,4 +1,4 @@
-This page describes the design of the cacheing mechanisms implemented in the 5GTANGO platforms.
+This page describes the design of the caching mechanisms implemented in the 5GTANGO platforms.
 
 # Context
 
