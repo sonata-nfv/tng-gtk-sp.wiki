@@ -15,3 +15,9 @@ We would like to use the following (asynchronous):
 $ curl -X POST <base_url>/api/v3/requests \
   -d '{ "request_type":"CREATE_SLICE", "nstId":"3a2535d6-8852-480b-a4b5-e216ad7ba55f", "name":"Testing", "description":"Test desc"}' 
 ```
+
+Slice instantiation parameters:
+
+```shell
+{"name": "nsiName", "description": "nsiDescription", "nstId": "nstID"}
+```
