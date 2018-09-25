@@ -9,6 +9,13 @@ $ curl -X POST <base_url>/api/v3/slice-instances \
   -d '{"nstId":"3a2535d6-8852-480b-a4b5-e216ad7ba55f", "name":"Testing", "description":"Test desc"}' 
 ```
 
+where:
+* `nstId` is the `UUID` of the slice template defining the slice to instantiate;
+* `name` is the name given to this slice instance (and to their services instances);
+* `description` is a description of the slice instance;
+
+Being synchronous, this request often times out, since the creation of each service from the slice may take 2 to 4 minutes in total.
+
 We would like to use the following (asynchronous):
 
 ```shell
@@ -16,8 +23,7 @@ $ curl -X POST <base_url>/api/v3/requests \
   -d '{ "request_type":"CREATE_SLICE", "nstId":"3a2535d6-8852-480b-a4b5-e216ad7ba55f", "name":"Testing", "description":"Test desc"}' 
 ```
 
-Slice instantiation parameters:
+Where `nstId`, `name` and `description` have the same meaning as above, and:
+* `request_type` must be `CREATE_SLICE` in this case
 
-```shell
-{"name": "nsiName", "description": "nsiDescription", "nstId": "nstID"}
-```
+
