@@ -20,11 +20,12 @@ We would like to use the following (asynchronous):
 
 ```shell
 $ curl -X POST <base_url>/api/v3/requests \
-  -d '{ "request_type":"CREATE_SLICE", "nstId":"3a2535d6-8852-480b-a4b5-e216ad7ba55f", "name":"Testing", "description":"Test desc"}' 
+  -d '{ "request_type":"CREATE_SLICE", "nstId":"3a2535d6-8852-480b-a4b5-e216ad7ba55f", "name":"Testing", "description":"Test desc", "slice_instance_ready_callback":"http://..."}' 
 ```
 
 Where `nstId`, `name` and `description` have the same meaning as above, and:
 * `request_type` must be `CREATE_SLICE` in this case
+* `slice_instance_ready_callback` is the URL of a callback the Slice Manager will call when the slice instance is ready.
 
 This new API would work as follows:
 
