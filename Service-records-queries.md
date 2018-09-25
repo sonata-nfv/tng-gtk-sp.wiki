@@ -16,6 +16,42 @@ Expected returned data is:
 * `HTTP` code `400` (`Bad Request`), if the `:record_uuid` is mal-formed;
 * `HTTP` code `404` (`Not Found`), if the service record is not found.
 
+An example of the result of this command is the following:
+```shell
+{
+    "created_at": "2018-07-27T05:26:01.286+00:00", 
+    "descriptor_reference": "674b4904-e716-46ac-8d53-2afd837fd258", 
+    "descriptor_version": "nsr-schema-01", 
+    "network_functions": [
+        {
+            "vnfr_id": "4a586359-d668-4e16-9a59-3fbf97357615"
+        }
+    ], 
+    "status": "normal operation", 
+    "updated_at": "2018-07-27T05:26:01.286+00:00", 
+    "uuid": "27b5987a-09b5-4d9f-a169-7b27ede2b884", 
+    "version": "1", 
+    "virtual_links": [
+        {
+            "connection_points_reference": [
+                "vnf_haproxy:cpmgmt", 
+                "nscpmgmt"
+            ], 
+            "connectivity_type": "E-LAN", 
+            "id": "vlmgmt"
+        }, 
+        {
+            "connection_points_reference": [
+                "vnf_haproxy:cpexternal", 
+                "nscpexternal"
+            ], 
+            "connectivity_type": "E-Line", 
+            "id": "vlexternal"
+        }
+    ]
+}
+```
+
 # Querying several service records
 Querying many existing service records can be done using the following command (default values for `DEFAULT_PAGE_SIZE` and `DEFAULT_PAGE_NUMBER` are used):
 

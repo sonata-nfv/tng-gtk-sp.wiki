@@ -1,7 +1,38 @@
 This wiki page is part of the [usage documentation](usage-documentation) of the [`tng-gtk-sp`](https://github.com/sonata-nfv/tng-gtk-sp) module.
 
 # Context
-Records are stored in the [Repository](https://github.com/sonata-nfv/tng-rep) where are created on each function (or service, see [Service records queries](service-records-queries)) instantiation.
+Requests are made to the SP to make a service (or other entity in the future) evolve in its life-cycle.
+
+Due to the asynchronous nature of the [MANO](https://github.com/sonata-nfv/son-mano-framework) and of the VIMs/WIMs used by it, **requesting** a change is also an asynchronous process.
+
+The complete process is shown in the next two figures (Figures 5.7 and 5.8 from the [D2.2 Architecture Design](http://5gtango.eu/documents/D22_v1.pdf) project deliverable).
+
+<p align="center"><img src="https://github.com/sonata-nfv/tng-gtk-sp/wiki/images/Fig5-7_Service_instantiation_I.png" /></p>
+
+<p align="center"><img src="https://github.com/sonata-nfv/tng-gtk-sp/wiki/images/Fig5-8_Service_instantiation_II.png" /></p>
+
+The most common request is for service instantiations. This request is usually done by a **customer** in the [Portal](https://github.com/sonata-nfv/tng-portal).
+
+# Creating a request
+A request is created by `POST`ing a service (descriptor) UUID using the command:
+```shell
+$ curl -H 'content-type:application/json' :api_root/requests \
+  -d '{"service_uuid":":service_uuid"}'
+```
+
+In this `POST`, the `JSON` in the body can have a number of other parameters:
+* `request_type`: defaults to `CREATE_SERVICE`, can also be `TERMINATE_SERVICE`;
+* `ingresses`: defaults to `[]` (an empty array), that may hold the list of ingress points the customer wants the service instance to be connected to;
+
+    t.string "status", default: "NEW"
+    t.string "request_type", default: "CREATE_SERVICE"
+    t.uuid "instance_uuid"
+    t.string "ingresses", default: "[]"
+    t.string "egresses", default: "[]"
+    t.string "callback", default: ""
+    t.string "blacklist", default: "[]"
+    t.uuid "customer_uuid"
+    t.uuid "sla_id"
 
 # Querying a specific function record
 We may query a specific function record by executing the command:
@@ -72,5 +103,5 @@ $ http POST pre-int-sp-ath.5gtango.eu:32002/api/v3/requests uuid=e543ca9b-c95c-4
         "sla_uuid": null, 
         "status": "READY", 
         "updated_at": "2018-06-19T12:30:04.054Z", 
-        "uuid": "d795b494-d1b7-402d-b92f-c6f56614b290"
+        "service_uuid": "d795b494-d1b7-402d-b92f-c6f56614b290"
     }
