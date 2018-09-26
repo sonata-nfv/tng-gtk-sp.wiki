@@ -29,7 +29,7 @@ Where `nstId`, `name` and `description` have the same meaning as above, and:
 
 This new API would work as follows:
 
-<p align="center"><img src="https://github.com/sonata-nfv/tng-gtk-sp/wiki/images/asynch_slice_request_v3.png" /></p>
+<p align="center"><img src="https://github.com/sonata-nfv/tng-gtk-sp/wiki/images/asynch_slice_request_v4.png" /></p>
 
 (Edit [here](https://www.planttext.com/?text=ZPFTRi8m38NlynI-10bu03HD8AWcfC4cYYRjgWg9Eo9AqgKEQ6y_zuV1se5s5RLrpZd-x4uAafx28HCoaBFXi4Klf2BduTLvafce3nW-mfCat2FcwCTWyGH5PXI2iInX5VRuNCpxubBLlZDRHzDDbCJFYra4hRgur4gM7tUa1_NRnAFKNucIMRQLQZy0vRp7J99njlJFdCiXvVmerGvMyHn2C9grW7R8pni1LwdWOTZnHdzikUlAtRIi-x-LRdGRhT-utqxfbQd7pu05WLGASq8DdUBbTFKoRWAHuK_da7MsCiXeD19ejRZPcaSAtZPajx8mYWLJnptB0pB5m1GjnIGf58DAhfayorptLGieHb4IFuT7NOC_xT3YaStbEMAoRjep1MXdiOE_RgvD7HZV_FqUjd8CtQ5SYFoKjkvfnoQ4tbRtAQJfV_3LRdyiOA-rVxSt8kIw6bq5iE5s5t9b92QSYt_GRm00))
 
