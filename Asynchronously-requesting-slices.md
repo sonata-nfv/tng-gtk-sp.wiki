@@ -31,13 +31,13 @@ This new API would work as follows:
 
 <p align="center"><img src="https://github.com/sonata-nfv/tng-gtk-sp/wiki/images/asynch_slice_request_v3.png" /></p>
 
-(Edit [here](https://www.planttext.com/?text=ZPFHRi8m34NVynL-10du03HD85fDI8DD54tQKnKITqIKf4iTqFv-fYs3jGFjAMfh-zvxd4vAafx2FXSoaBDXlq4lf2BduTLvahce3nW-mfCat24MwCTWyGXbRXI2iJp2AkpnEOy6zTlKezHVgP9vlf5grnUNtlQasIgUhkCqUPxFOcZL9TMinSTTGUMynroISNOUzKNkN04P-qUfjh1C8WZ1QEu2sY8_hmLSwSF3iAE2_j3IqLKmqqdrQzADNF7gZPDrIgz4FNu6B0caKbWGQkWKBwRBbt5ZY0n_EfkilPsCZ4OZWLQBcz4yKl2sORYHfL4yC7ESMUwHAGQcQ2aXIQ4SLEEQpVEOwrpr0CKeJiJFvb7Nu8zRj7XWSNcscAwQUAO4xInsyDVXsjI1yKNlzx2Trj1ToeN8JschJpiM8VIswgUGPV_1LwlzSRTxhVjt-qQ4GbUhgm0stEv2heJ4X7tn3_eD))
+(Edit [here](https://www.planttext.com/?text=ZPFTRi8m38NlynI-10bu03HD8AWcfC4cYYRjgWg9Eo9AqgKEQ6y_zuV1se5s5RLrpZd-x4uAafx28HCoaBFXi4Klf2BduTLvafce3nW-mfCat2FcwCTWyGH5PXI2iInX5VRuNCpxubBLlZDRHzDDbCJFYra4hRgur4gM7tUa1_NRnAFKNucIMRQLQZy0vRp7J99njlJFdCiXvVmerGvMyHn2C9grW7R8pni1LwdWOTZnHdzikUlAtRIi-x-LRdGRhT-utqxfbQd7pu05WLGASq8DdUBbTFKoRWAHuK_da7MsCiXeD19ejRZPcaSAtZPajx8mYWLJnptB0pB5m1GjnIGf58DAhfayorptLGieHb4IFuT7NOC_xT3YaStbEMAoRjep1MXdiOE_RgvD7HZV_FqUjd8CtQ5SYFoKjkvfnoQ4tbRtAQJfV_3LRdyiOA-rVxSt8kIw6bq5iE5s5t9b92QSYt_GRm00))
 
 These steps mean the following:
 
-1. The **Portal** requests the **Gatekeeper** for a new **network slice instance**, giving it the Network Slice Template of the slice (`slice_ready_callback` is given by the **Gatekeeper**);
-1. CREATE_SLICE 
-1. new slice instance(nstID, correlationID)
+1. The **Portal** requests the **Gatekeeper** for a new **network slice instance**, giving it the Network Slice Template UUID of the slice;
+1. The **Gatekeeper** registers the `CREATE_SLICE` request, giving it a `correlation ID` to be passed to the **Slice Manager**...
+1. ...and requests the new slice instance to the **Slice Manager**;
 1. new service instance(nsdID, si_ready_callback)
 1. CREATE_SERVICE
 1. request accepted 
