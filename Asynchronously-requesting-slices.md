@@ -38,7 +38,7 @@ These steps mean the following:
 1. The **Portal** requests the **Gatekeeper** for a new **network slice instance**, giving it the Network Slice Template UUID of the slice;
 1. The **Gatekeeper** registers the `CREATE_SLICE` request, giving it a `correlation ID` to be passed to the **Slice Manager**...
 1. ...and requests the new slice instance to the **Slice Manager**;
-1. new service instance(nsdID, si_ready_callback)
+1. For every NS in the Slice Template, the **Slice Manager** asks the **Gatekeeper** for a new **service instance**, passing the `NSD UUID` and a `si_ready_callback` URL (this is the usual flow for instantiating a service);
 1. CREATE_SERVICE
 1. request accepted 
 1. instantiate service(nsdID)
