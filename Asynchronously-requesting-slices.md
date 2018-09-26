@@ -39,10 +39,10 @@ These steps mean the following:
 1. The **Gatekeeper** registers the `CREATE_SLICE` request, giving it a `correlation ID` to be passed to the **Slice Manager**...
 1. ...and requests the new slice instance to the **Slice Manager**;
 1. For every NS in the Slice Template, the **Slice Manager** asks the **Gatekeeper** for a new **service instance**, passing the `NSD UUID` and a `si_ready_callback` URL (this is the usual flow for instantiating a service);
-1. CREATE_SERVICE
-1. request accepted 
-1. instantiate service(nsdID)
-1. return slice basic info: name, currentStatus, ...
+1. The **Gatekeeper** registers the `CREATE_SERVICE` request, giving it a `service instantiation correlation ID` to be passed to the **MANO**;
+1. The **Gatekeeper** notifies the **Slice Manager** that the service instantiation request was accepted...
+1. ...and passes it to the **MANO** (with the corresponding NSD, VNFDs and the `service instantiation correlation ID`);
+1. When all services included in t8he Slice Template are instantiated, return slice basic info: name, currentStatus, ...
 1. slice creation requested
 1. service instance READY
 1. call si_ready_callback(nsdID)
