@@ -29,9 +29,9 @@ Where `nstId`, `name` and `description` have the same meaning as above, and:
 
 This new API would work as follows:
 
-<p align="center"><img src="https://github.com/sonata-nfv/tng-gtk-sp/wiki/images/asynch_slice_request_v2.png" /></p>
+<p align="center"><img src="https://github.com/sonata-nfv/tng-gtk-sp/wiki/images/asynch_slice_request_v3.png" /></p>
 
-Edit [here](https://www.planttext.com/?text=VPFHQi8m58RlynJdKc7w03A6OiieJ3Ui37PLikHq5hEcIvEDlVrEqperjRqAJSz__k_yd2nhourrduenBgmsyAADvOgr1ymUu95RF29MQ1PGuW_KgX08HKd2Kk24pYIwQsypWrp-Pe8hzSx5SShEsh3JUXUlzd6MFYNh68AwrFVQV8mQ2cqCAcuBNIRHzCHxFxjoQQM2i9ewCFZbiBOecTAwWfp6HIuEi4qZSAwGP0BsWFIzPt3Hg6aRGg7v3h2apw7eXN3LQI26UFTAGVHABqmxTk12O4KZGAzuize-BpeWMz2l4sJBre3Cv_FUOAqid0S8B7eR0se6x8zxzlel3NHIaub5KtgzTNdEi9IiGHjClFMwiMAJO0s6atQLz97uZUZ27DqQRyIMn4Qlumy0)
+Edit [here](https://www.planttext.com/?text=ZPFHRi8m34NVynL-10du03HD85fDI8DD54tQKnKITqIKf4iTqFv-fYs3jGFjAMfh-zvxd4vAafx2FXSoaBDXlq4lf2BduTLvahce3nW-mfCat24MwCTWyGXbRXI2iJp2AkpnEOy6zTlKezHVgP9vlf5grnUNtlQasIgUhkCqUPxFOcZL9TMinSTTGUMynroISNOUzKNkN04P-qUfjh1C8WZ1QEu2sY8_hmLSwSF3iAE2_j3IqLKmqqdrQzADNF7gZPDrIgz4FNu6B0caKbWGQkWKBwRBbt5ZY0n_EfkilPsCZ4OZWLQBcz4yKl2sORYHfL4yC7ESMUwHAGQcQ2aXIQ4SLEEQpVEOwrpr0CKeJiJFvb7Nu8zRj7XWSNcscAwQUAO4xInsyDVXsjI1yKNlzx2Trj1ToeN8JschJpiM8VIswgUGPV_1LwlzSRTxhVjt-qQ4GbUhgm0stEv2heJ4X7tn3_eD)
 
 ## Impact on using the Slice Manager with other SPs
 
