@@ -42,7 +42,7 @@ These steps mean the following:
 1. The **Gatekeeper** registers the `CREATE_SERVICE` request, giving it a `service instantiation correlation ID` to be passed to the **MANO**;
 1. The **Gatekeeper** notifies the **Slice Manager** that the service instantiation request was accepted...
 1. ...and passes it to the **MANO** (with the corresponding NSD, VNFDs and the `service instantiation correlation ID`);
-1. When all services included in t8he Slice Template are instantiated, return slice basic info: name, currentStatus, ...
+1. When all service instantiations have been requested, the **Slice Manager** returns to the **Gatekeeper** the slice instance basic info (`name`, `currentStatus`, ...);
 1. slice creation requested
 1. service instance READY
 1. call si_ready_callback(nsdID)
@@ -51,6 +51,10 @@ These steps mean the following:
 1. update slice request
 1. slice ready
 
+# Foreseen changes
+The following are the foressen changes, in order to implement this flow:
+
+1. The **Slice Manager** will have to provide
 ## Impact on using the Slice Manager with other SPs
 
 We haven't dealt with this issue, we need to better understand how the alternative SPs work.
