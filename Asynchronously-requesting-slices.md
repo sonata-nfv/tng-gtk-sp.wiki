@@ -44,8 +44,8 @@ These steps mean the following:
 1. ...and passes it to the **MANO** (with the corresponding NSD, VNFDs and the `service instantiation correlation ID`);
 1. When all service instantiations have been requested, the **Slice Manager** returns to the **Gatekeeper** the slice instance basic info (`name`, `currentStatus`, ...);
 1. The **Gatekeeper** can then notify the **Portal** that the slice creation request was successfuly saved;
-1. For every service instance requested, the **Gatekeeper** notifies the  in the Slice Templateservice instance READY
-1. call si_ready_callback(nsdID)
+1. For every service instance requested, the **MANO** notifies the **Gatekeeper** in the usual way (by message)...
+1. ...which then uses the `si_ready_callback` (nsdID)
 1. do internall stuff
 1. call slice_ready_callback(correlationID)
 1. update slice request
