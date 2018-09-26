@@ -31,7 +31,23 @@ This new API would work as follows:
 
 <p align="center"><img src="https://github.com/sonata-nfv/tng-gtk-sp/wiki/images/asynch_slice_request_v3.png" /></p>
 
-Edit [here](https://www.planttext.com/?text=ZPFHRi8m34NVynL-10du03HD85fDI8DD54tQKnKITqIKf4iTqFv-fYs3jGFjAMfh-zvxd4vAafx2FXSoaBDXlq4lf2BduTLvahce3nW-mfCat24MwCTWyGXbRXI2iJp2AkpnEOy6zTlKezHVgP9vlf5grnUNtlQasIgUhkCqUPxFOcZL9TMinSTTGUMynroISNOUzKNkN04P-qUfjh1C8WZ1QEu2sY8_hmLSwSF3iAE2_j3IqLKmqqdrQzADNF7gZPDrIgz4FNu6B0caKbWGQkWKBwRBbt5ZY0n_EfkilPsCZ4OZWLQBcz4yKl2sORYHfL4yC7ESMUwHAGQcQ2aXIQ4SLEEQpVEOwrpr0CKeJiJFvb7Nu8zRj7XWSNcscAwQUAO4xInsyDVXsjI1yKNlzx2Trj1ToeN8JschJpiM8VIswgUGPV_1LwlzSRTxhVjt-qQ4GbUhgm0stEv2heJ4X7tn3_eD)
+(Edit [here](https://www.planttext.com/?text=ZPFHRi8m34NVynL-10du03HD85fDI8DD54tQKnKITqIKf4iTqFv-fYs3jGFjAMfh-zvxd4vAafx2FXSoaBDXlq4lf2BduTLvahce3nW-mfCat24MwCTWyGXbRXI2iJp2AkpnEOy6zTlKezHVgP9vlf5grnUNtlQasIgUhkCqUPxFOcZL9TMinSTTGUMynroISNOUzKNkN04P-qUfjh1C8WZ1QEu2sY8_hmLSwSF3iAE2_j3IqLKmqqdrQzADNF7gZPDrIgz4FNu6B0caKbWGQkWKBwRBbt5ZY0n_EfkilPsCZ4OZWLQBcz4yKl2sORYHfL4yC7ESMUwHAGQcQ2aXIQ4SLEEQpVEOwrpr0CKeJiJFvb7Nu8zRj7XWSNcscAwQUAO4xInsyDVXsjI1yKNlzx2Trj1ToeN8JschJpiM8VIswgUGPV_1LwlzSRTxhVjt-qQ4GbUhgm0stEv2heJ4X7tn3_eD))
+
+1. new slice instance(nstID, slice_ready_callback)
+1. CREATE_SLICE 
+1. new slice instance(nstID, correlationID)
+1. new service instance(nsdID, si_ready_callback)
+1. CREATE_SERVICE
+1. request accepted 
+1. instantiate service(nsdID)
+1. return slice basic info: name, currentStatus, ...
+1. slice creation requested
+1. service instance READY
+1. call si_ready_callback(nsdID)
+1. do internall stuff
+1. call slice_ready_callback(correlationID)
+1. update slice request
+1. slice ready
 
 ## Impact on using the Slice Manager with other SPs
 
