@@ -105,3 +105,17 @@ $ http POST pre-int-sp-ath.5gtango.eu:32002/api/v3/requests uuid=e543ca9b-c95c-4
         "updated_at": "2018-06-19T12:30:04.054Z", 
         "service_uuid": "d795b494-d1b7-402d-b92f-c6f56614b290"
     }
+```
+
+# Scaling out or in
+Impact on Policies? No impact at first. Later we can validate if the VNF to be scaled has an active Policy running, and prevent the extra request.
+
+## Scaling out
+
+## Scaling in
+
+scaling_type: 'addvnf'
+service_instance_id: 33b4d018-d19c-46b0-9aad-c1e0cb54c4d5
+vnfd_id: 9c4d18c2-a31c-43b6-bda5-f9976a88ab2d
+constraints:
+  vim_id: 1111-22222222-33333333-4444
