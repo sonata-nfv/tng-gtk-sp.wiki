@@ -1,10 +1,8 @@
-
-# Scaling out or in
 Impact on Policies? No impact at first. Later we can validate if the VNF to be scaled has an active Policy running, and prevent the extra request.
 
-## Scaling out
+# Scaling out
 
-## Scaling in
+# Scaling in
 
 scaling_type: 'addvnf'
 service_instance_id: 33b4d018-d19c-46b0-9aad-c1e0cb54c4d5
