@@ -1,4 +1,6 @@
-# Creating a request
+This wiki page is part of the [usage ](usage-) and explains how to use the `[5GTANGO API](tng-api-gtw) to instantiate a service or terminate an instance of a service.
+
+# Service instantiation request
 A request is created by `POST`ing a service (descriptor) UUID using the command:
 ```shell
 $ curl -H 'content-type:application/json' :api_root/requests \
@@ -90,4 +92,44 @@ $ http POST pre-int-sp-ath.5gtango.eu:32002/api/v3/requests uuid=e543ca9b-c95c-4
         "updated_at": "2018-06-19T12:30:04.054Z", 
         "service_uuid": "d795b494-d1b7-402d-b92f-c6f56614b290"
     }
+```
+
+---
+
+# examples
+
+```
+$ http POST pre-int-sp-ath.5gtango.eu:32002/api/v3/requests service_uuid=34b6a8a6-1398-4ba4-a43d-69e8647fc496
+HTTP/1.1 201 Created
+Content-Length: 467
+X-Timing: 0.594148066
+connection: close
+content-type: application/json
+server: thin
+x-content-type-options: nosniff
+
+{
+    "blacklist": "[]",
+    "callback": "",
+    "created_at": "2019-03-15T15:36:07.797Z",
+    "customer_email": null,
+    "customer_name": null,
+    "description": "",
+    "egresses": "[]",
+    "error": "",
+    "id": "862ed3af-85b8-43a0-b340-90220f6af01a",
+    "ingresses": "[]",
+    "instance_uuid": null,
+    "name": "",
+    "request_type": "CREATE_SERVICE",
+    "service": {
+        "name": "tango-nsd",
+        "uuid": "34b6a8a6-1398-4ba4-a43d-69e8647fc496",
+        "vendor": "eu.5gtango",
+        "version": "0.9"
+    },
+    "sla_id": null,
+    "status": "NEW",
+    "updated_at": "2019-03-15T15:36:07.797Z"
+}
 ```
