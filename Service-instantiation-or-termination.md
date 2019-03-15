@@ -170,3 +170,76 @@ x-content-type-options: nosniff
 }
 ```
 
+# Service instance termination
+
+```
+$ http POST pre-int-sp-ath.5gtango.eu:32002/api/v3/requests instance_uuid=7fe8ff3f-e5ce-4fe1-8eb0-13cf9b139550 request_type=TERMINATE_SERVICE
+HTTP/1.1 201 Created
+Content-Length: 504
+X-Timing: 0.232575762
+connection: close
+content-type: application/json
+server: thin
+x-content-type-options: nosniff
+
+{
+    "blacklist": "[]",
+    "callback": "",
+    "created_at": "2019-03-15T15:42:11.286Z",
+    "customer_email": null,
+    "customer_name": null,
+    "description": "",
+    "egresses": "[]",
+    "error": "",
+    "id": "1ae53454-7bef-4256-9f2e-8e3e814dd651",
+    "ingresses": "[]",
+    "instance_uuid": "7fe8ff3f-e5ce-4fe1-8eb0-13cf9b139550",
+    "name": "",
+    "request_type": "TERMINATE_SERVICE",
+    "service": {
+        "name": "tango-nsd",
+        "uuid": "34b6a8a6-1398-4ba4-a43d-69e8647fc496",
+        "vendor": "eu.5gtango",
+        "version": "0.9"
+    },
+    "sla_id": null,
+    "status": "NEW",
+    "updated_at": "2019-03-15T15:42:11.286Z"
+}
+```
+
+```
+$ http pre-int-sp-ath.5gtango.eu:32002/api/v3/requests/1ae53454-7bef-4256-9f2e-8e3e814dd651
+HTTP/1.1 200 OK
+Content-Length: 506
+X-Timing: 10.122801559
+connection: close
+content-type: application/json
+server: thin
+x-content-type-options: nosniff
+
+{
+    "blacklist": "[]",
+    "callback": "",
+    "created_at": "2019-03-15T15:42:11.286Z",
+    "customer_email": null,
+    "customer_name": null,
+    "description": "",
+    "egresses": "[]",
+    "error": "",
+    "id": "1ae53454-7bef-4256-9f2e-8e3e814dd651",
+    "ingresses": "[]",
+    "instance_uuid": "7fe8ff3f-e5ce-4fe1-8eb0-13cf9b139550",
+    "name": "",
+    "request_type": "TERMINATE_SERVICE",
+    "service": {
+        "name": "tango-nsd",
+        "uuid": "34b6a8a6-1398-4ba4-a43d-69e8647fc496",
+        "vendor": "eu.5gtango",
+        "version": "0.9"
+    },
+    "sla_id": null,
+    "status": "READY",
+    "updated_at": "2019-03-15T15:42:17.268Z"
+}
+```
