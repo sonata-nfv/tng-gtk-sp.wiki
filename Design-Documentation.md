@@ -5,6 +5,7 @@
 * [Caching (read) requests](Caching-read-requests)
 * [Configurations](Configurations)
 * [Unit tests](Unit-tests)
+* [Requests management](requests-management)
 
 
 
