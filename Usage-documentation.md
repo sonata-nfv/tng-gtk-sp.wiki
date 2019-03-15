@@ -10,5 +10,5 @@ For your convenience, this page is just the entry point to the remaining usage d
 * [Function records queries](function-records-queries);
 * [Service instantiation or termination](service-instantiation-termination) ([old version](requests-management));
 * [Slice instantiation or termination](slice-instantiation-termination);
-* [Service scaling out or in](service-scaling-out-in);
+* [Service scaling out or in](service-scaling-out-or-in);
 * [Other endpoints](other-endpoints).
