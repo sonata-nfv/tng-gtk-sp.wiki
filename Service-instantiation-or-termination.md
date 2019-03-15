@@ -96,7 +96,7 @@ $ http POST pre-int-sp-ath.5gtango.eu:32002/api/v3/requests uuid=e543ca9b-c95c-4
 
 ---
 
-# examples
+## Examples
 
 ```
 $ http POST pre-int-sp-ath.5gtango.eu:32002/api/v3/requests service_uuid=34b6a8a6-1398-4ba4-a43d-69e8647fc496
@@ -133,3 +133,40 @@ x-content-type-options: nosniff
     "updated_at": "2019-03-15T15:36:07.797Z"
 }
 ```
+
+```
+$ http pre-int-sp-ath.5gtango.eu:32002/api/v3/requests/862ed3af-85b8-43a0-b340-90220f6af01a
+HTTP/1.1 200 OK
+Content-Length: 503
+X-Timing: 10.099343681
+connection: close
+content-type: application/json
+server: thin
+x-content-type-options: nosniff
+
+{
+    "blacklist": "[]",
+    "callback": "",
+    "created_at": "2019-03-15T15:36:07.797Z",
+    "customer_email": null,
+    "customer_name": null,
+    "description": "",
+    "egresses": "[]",
+    "error": "",
+    "id": "862ed3af-85b8-43a0-b340-90220f6af01a",
+    "ingresses": "[]",
+    "instance_uuid": "7fe8ff3f-e5ce-4fe1-8eb0-13cf9b139550",
+    "name": "",
+    "request_type": "CREATE_SERVICE",
+    "service": {
+        "name": "tango-nsd",
+        "uuid": "34b6a8a6-1398-4ba4-a43d-69e8647fc496",
+        "vendor": "eu.5gtango",
+        "version": "0.9"
+    },
+    "sla_id": null,
+    "status": "READY",
+    "updated_at": "2019-03-15T15:36:36.553Z"
+}
+```
+
