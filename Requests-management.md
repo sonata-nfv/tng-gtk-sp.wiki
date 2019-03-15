@@ -1,4 +1,4 @@
-This wiki page is part of the [usage documentation](usage-documentation) of the [`tng-gtk-sp`](https://github.com/sonata-nfv/tng-gtk-sp) module.
+This wiki page is part of the [design documentation](design-documentation) of the [`tng-gtk-sp`](https://github.com/sonata-nfv/tng-gtk-sp) module.
 
 # Context
 Requests are made to the SP to make a service (or other entity in the future) evolve in its life-cycle.
