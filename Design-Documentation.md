@@ -6,6 +6,7 @@
 * [Configurations](Configurations)
 * [Unit tests](Unit-tests)
 * [Requests management](requests-management)
+* [Slice management](Slice-management)
 
 
 
