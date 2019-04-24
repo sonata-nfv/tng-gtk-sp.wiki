@@ -6,7 +6,7 @@ This wiki page describes the relationship between the GTK and the Network Slice 
 # Slice instance management
 
 # Slice Composition (Internal NetServ. Conn.)
-The GTK will provide 5 enpoints which are related to the IA RabbitMQ topics (https://github.com/sonata-nfv/tng-sp-ia/wiki/RabbitMQ-API-Reference)
+This sectiond escribes how the GTK helps by forwarding the right information to the IA or the MANO components in order to allow the slice-mngr to create the internal slice vlds to connect the network services composing a slice among them. The GTK will provide 5 enpoints which are related to the IA RabbitMQ topics (https://github.com/sonata-nfv/tng-sp-ia/wiki/RabbitMQ-API-Reference)
 
 ### (GET) VIMs Resources Information
 The GTK receives the GET request from the slice-mngr and forwards it to the IA in order to get the latest infromation of all the registered VIMs in the Service Platform. With this information, slice-mngr cand ecide where to instantiate the different services composing the slice.
