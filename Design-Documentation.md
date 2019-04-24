@@ -7,6 +7,7 @@
 * [Unit tests](Unit-tests)
 * [Requests management](requests-management)
 * [Slice management](Slice-management)
+* [Monitoring data access](Monitoring-data-access)
 
 
 
