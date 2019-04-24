@@ -5,7 +5,7 @@ This wiki page describes the relationship between the GTK and the Network Slice 
 
 # Slice instance management
 
-# Slice Composition (Intenal Network Services connections)
+# Slice Composition (Intenal NetServices Connections)
 The GTK will provide 5 enpoints which are related to the IA RabbitMQ topics (https://github.com/sonata-nfv/tng-sp-ia/wiki/RabbitMQ-API-Reference)
 
 ### (GET) VIMs Resources Information
