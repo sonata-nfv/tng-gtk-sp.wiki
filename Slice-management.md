@@ -106,7 +106,7 @@ The GTK receives the DELETE request from the slice-mngr and forwards it to the I
 The GTK receives the POST request from the slice-mngr and forwards it to the ~~component~~...
 
  - component reference:
-  - internal request for the slice-mngr &rarr; action: **POST**, url:  **tng-gtk-sp:5000/slice/wan_nets**
+  - internal request for the slice-mngr &rarr; action: **POST**, url:  **tng-gtk-sp:5000/slice/wan-networks**
  - payload to forward from slice-mngr to the ~~component~~ &rarr; _____
  - response to forward from ~~component~~ to slice-mngr &darr;  _____
 
@@ -114,6 +114,6 @@ The GTK receives the POST request from the slice-mngr and forwards it to the ~~c
 The GTK receives the DELETE request from the slice-mngr and forwards it to the IA in order to remove the networks in each specified VIM.
 
  - ~~component~~ reference:
- - internal request for the slice-mngr &rarr; action: **DELETE**, url:  **tng-gtk-sp:5000/slice/wan_nets**
+ - internal request for the slice-mngr &rarr; action: **DELETE**, url:  **tng-gtk-sp:5000/slice/wan-networks**
  - payload to forward from slice-mngr to the ~~component~~ &rarr; _____
  - response to forward from ~~component~~ to slice-mngr &darr;  _____
