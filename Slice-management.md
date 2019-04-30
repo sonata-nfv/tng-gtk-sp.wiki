@@ -46,8 +46,7 @@ The GTK receives the POSTrequest from the slice-mngr and forwards it to the IA i
 
  - IA reference: https://github.com/sonata-nfv/tng-sp-ia/wiki/RabbitMQ-API-Reference#create-networks-for-service-deployment
   - internal request for the slice-mngr &rarr; action: **POST**, url:  **tng-gtk-sp:5000/slice/networks**
- - payload to forward from slice-mngr to the IA &rarr; null
- - response to forward from IA to slice-mngr &darr; 
+  - payload to forward from slice-mngr to the IA &darr; 
  ```json
 {
   instance_id: String,
@@ -77,14 +76,17 @@ The GTK receives the POSTrequest from the slice-mngr and forwards it to the IA i
   ]
 }
 ```
+   - response to forward from IA to slice-mngr &darr;
+```
+{request_status: "COMPLETED"|"ERROR", message: ""|"error message"}
+```
 
 ### (DELETE) Remove Slice VLDs (slice internal networks)
 The GTK receives the DELETE request from the slice-mngr and forwards it to the IA in order to remove the networks in each specified VIM.
 
  - IA reference: https://github.com/sonata-nfv/tng-sp-ia/wiki/RabbitMQ-API-Reference#delete-networks-for-service-deployment
-  - internal request for the slice-mngr &rarr; action: **DELETE**, url:  **tng-gtk-sp:5000/slice/networks**
- - payload to forward from slice-mngr to the IA &rarr; null
- - response to forward from IA to slice-mngr &darr; 
+ - internal request for the slice-mngr &rarr; action: **DELETE**, url:  **tng-gtk-sp:5000/slice/networks**
+ - payload to forward from slice-mngr to the IA &darr; null
  ```json
 {
   instance_id: String,
@@ -101,6 +103,11 @@ The GTK receives the DELETE request from the slice-mngr and forwards it to the I
   ]
 }
 ```
+   - response to forward from IA to slice-mngr &darr;
+```
+{request_status: "COMPLETED"|"ERROR", message: ""|"error message"}
+```
+
 
 ### (POST) Create WAN Connections (future work)
 The GTK receives the POST request from the slice-mngr and forwards it to the ~~component~~...
