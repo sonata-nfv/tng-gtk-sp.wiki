@@ -76,10 +76,9 @@ The GTK receives the POSTrequest from the slice-mngr and forwards it to the IA i
   ]
 }
 ```
-   - response to forward from IA to slice-mngr &darr;
-```
-{"request_statu": "COMPLETED"|"ERROR", "message": ""|"error message"}
-```
+   - response from IA to GTK &rarr; {"request_statu": "COMPLETED"|"ERROR", "message": ""|"error message"}
+   - response from GTK to Gslice-mngr &rarr; ("", 201) | ({"error_msg":"string"}, 400)
+
 
 ### (DELETE) Remove Slice VLDs (slice internal networks)
 The GTK receives the DELETE request from the slice-mngr and forwards it to the IA in order to remove the networks in each specified VIM.
@@ -103,10 +102,8 @@ The GTK receives the DELETE request from the slice-mngr and forwards it to the I
   ]
 }
 ```
-   - response to forward from IA to slice-mngr &darr;
-```
-{"request_status": "COMPLETED"|"ERROR", "message": ""|"error message"}
-```
+   - response from IA to GTK &rarr; {"request_statu": "COMPLETED"|"ERROR", "message": ""|"error message"}
+   - response from GTK to Gslice-mngr &rarr; ("", 204) | ({"error_msg":"string"}, 400)
 
 
 ### (POST) Create WAN Connections (future work)
