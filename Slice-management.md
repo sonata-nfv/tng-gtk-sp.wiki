@@ -17,25 +17,25 @@ The GTK receives the GET request from the slice-mngr and forwards it to the IA i
  - response to forward from IA to slice-mngr &darr; 
  ```json
   {
-  vim_list: [
+  "vim_list": [
     {
-      vim_uuid: String,
-      type: String,
-      vim_city: String,
-      vim_domain: String,
-      vim_name: String,
-      vim_endpoint: String,
-      memory_total: int,
-      memory_used: int,
-      core_total: int,
-      core_used: int
+      "vim_uuid": "String",
+      "type": "String",
+      "vim_city": "String",
+      "vim_domain": "String",
+      "vim_name": "String",
+      "vim_endpoint": "String",
+      "memory_total": "int",
+      "memory_used": "int",
+      "core_total": "int",
+      "core_used": "int"
     }
   ],
-  nep_list: [
+  "ep_list": [
     {
-      nep_uuid: String,
-      type: String,
-      nep_name: String
+      "nep_uuid": "String",
+      "type": "String",
+      "nep_name": "String"
     }
   ]
 }
@@ -49,25 +49,25 @@ The GTK receives the POSTrequest from the slice-mngr and forwards it to the IA i
   - payload to forward from slice-mngr to the IA &darr; 
  ```json
 {
-  instance_id: String,
-  vim_list: [
+  "instance_id": "String",
+  "vim_list": [
     {
-      uuid: String,
-      virtual_links: [
+      "uuid": "String",
+      "virtual_links": [
         {
-          id: String,
-          access: String,
-          dhcp: String,
-          cidr: String,
-          qos: String,
-          qos_requirements: {
-            bandwidth_limit: {
-              bandwidth: int,
-              bandwidth_unit: String
+          "id": "String",
+          "access": "String",
+          "dhcp": "String",
+          "cidr": "String",
+          "qos": "String",
+          "qos_requirements": {
+            "bandwidth_limit": {
+              "bandwidth": "int",
+              "bandwidth_unit": "String"
             },
-            minimum_bandwidth: {
-              bandwidth: int,
-              bandwidth_unit: String
+            "minimum_bandwidth": {
+              "bandwidth": "int",
+              "bandwidth_unit": "String"
             }
           }
         }
@@ -78,7 +78,7 @@ The GTK receives the POSTrequest from the slice-mngr and forwards it to the IA i
 ```
    - response to forward from IA to slice-mngr &darr;
 ```
-{request_status: "COMPLETED"|"ERROR", message: ""|"error message"}
+{"request_statu": "COMPLETED"|"ERROR", "message": ""|"error message"}
 ```
 
 ### (DELETE) Remove Slice VLDs (slice internal networks)
@@ -89,13 +89,13 @@ The GTK receives the DELETE request from the slice-mngr and forwards it to the I
  - payload to forward from slice-mngr to the IA &darr; null
  ```json
 {
-  instance_id: String,
-  vim_list: [
+  "instance_id": "String",
+  "vim_list": [
     {
-      uuid: String,
-      virtual_links: [
+      "uuid": "String",
+      "virtual_links": [
         {
-          id: String
+          "id": "String"
           }
         }
       ]
@@ -105,7 +105,7 @@ The GTK receives the DELETE request from the slice-mngr and forwards it to the I
 ```
    - response to forward from IA to slice-mngr &darr;
 ```
-{request_status: "COMPLETED"|"ERROR", message: ""|"error message"}
+{"request_status": "COMPLETED"|"ERROR", "message": ""|"error message"}
 ```
 
 
