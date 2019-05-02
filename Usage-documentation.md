@@ -11,4 +11,5 @@ For your convenience, this page is just the entry point to the remaining usage d
 * [Service instantiation or termination](service-instantiation-or-termination) ([old version](requests-management));
 * [Slice instantiation or termination](slice-instantiation-or-termination);
 * [Service scaling out or in](service-scaling-out-or-in);
+* [Service licensing](Service-licenses);
 * [Other endpoints](other-endpoints).
