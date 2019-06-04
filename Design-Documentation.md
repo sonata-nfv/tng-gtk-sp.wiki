@@ -8,8 +8,8 @@
 * [Requests management](requests-management)
 * [Slice management](Slice-management)
 * [Monitoring data access](Monitoring-data-access)
-
-
+* [Use flavour when instantiating a service with an SLA](Use-flavor-when-instantiating-a-service-with-an-sla)
+* [Check instantiation license when instantiating a service with an SLA](Check-instantiation-license-when-instantiating-a-service-with-an-sla)
 
 
 
