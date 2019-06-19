@@ -1,0 +1,1 @@
+This wiki page is part of the [usage ](usage-) and explains how to use the [`5GTANGO API`](tng-api-gtw) to instantiate a slice or terminate an instance of a slice.
