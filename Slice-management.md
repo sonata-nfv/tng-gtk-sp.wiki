@@ -184,7 +184,7 @@ The GTK receives the DELETE request from the slice-mngr and forwards it to the I
  - IA reference: https://github.com/sonata-nfv/tng-sp-ia/wiki/RabbitMQ-API-Reference#deconfigure-wan-for-service-instance
  - IA-MQRabbit Topic to subscribe: **infrastructure.service.wan.deconfigure**
  - internal request for the slice-mngr &rarr; action: **DELETE**, url:  **tng-gtk-sp:5000/slice/wan-networks**
- - payload to forward from slice-mngr to the IA &darr; null
+ - payload to forward from slice-mngr to the IA &darr;
  ```json
 {
   "service_instance_id": "String",
