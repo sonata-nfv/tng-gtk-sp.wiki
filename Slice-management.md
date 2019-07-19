@@ -80,8 +80,8 @@ The GTK receives the POSTrequest from the slice-mngr and forwards it to the IA i
 }
 ```
    - response:
-1.       from IA to GTK &rarr; {"request_status": "COMPLETED"|"ERROR", "message": ""|"error message"}
-1.       from GTK to Gslice-mngr &rarr; ("", 201) | ({"error_msg":"string"}, 400)
+1.       from IA to GTK; {"request_status": "COMPLETED"|"ERROR", "message": ""|"error message"}
+1.       from GTK to slice-mngr; ("", 201) | ({"error_msg":"string"}, 400)
 
 
 ### (DELETE) Remove Slice VLDs (slice internal networks)
@@ -107,7 +107,7 @@ The GTK receives the DELETE request from the slice-mngr and forwards it to the I
 }
 ```
    - response:
-1.       from IA to GTK &rarr; {"request_status": "COMPLETED"|"ERROR", "message": ""|"error message"}
+1.       from IA to GTK; {"request_status": "COMPLETED"|"ERROR", "message": ""|"error message"}
 1.       from GTK to slice-mngr; ("", 201) | ({"error_msg":"string"}, 400)
 
 ## WIMs Enforcement
@@ -175,7 +175,7 @@ The GTK receives the POST request from the slice-mngr and forwards it to the IA,
 }
 ```
    - response:
-1.       from IA to GTK &rarr; {"request_status": "COMPLETED"|"ERROR", "message": ""|"error message"}
+1.       from IA to GTK; {"request_status": "COMPLETED"|"ERROR", "message": ""|"error message"}
 1.       from GTK to slice-mngr; ("", 201) | ({"error_msg":"string"}, 400)
 
 ### (DELETE) Deconfigure WAN Connections
@@ -193,5 +193,5 @@ The GTK receives the DELETE request from the slice-mngr and forwards it to the I
 }
 ```
    - response:
-1.       from IA to GTK &rarr; {"request_status": "COMPLETED"|"ERROR", "message": ""|"error message"}
+1.       from IA to GTK; {"request_status": "COMPLETED"|"ERROR", "message": ""|"error message"}
 1.       from GTK to slice-mngr; ("", 201) | ({"error_msg":"string"}, 400)
