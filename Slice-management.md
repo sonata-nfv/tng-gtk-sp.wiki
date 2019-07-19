@@ -13,7 +13,7 @@ This sectiond escribes how the GTK helps by forwarding the right information to 
 The GTK receives the GET request from the slice-mngr and forwards it to the IA in order to get the latest infromation of all the registered VIMs in the Service Platform. With this information, slice-mngr cand ecide where to instantiate the different services composing the slice.
 
  - IA reference: https://github.com/sonata-nfv/tng-sp-ia/wiki/RabbitMQ-API-Reference#list-compute-vim
- - IA-MQRabbit Topic to subscribe: infrastructure.management.compute.list
+ - IA-MQRabbit Topic to subscribe: **infrastructure.management.compute.list**
  - internal request for the slice-mngr &rarr; action: **GET**, url:  **tng-gtk-sp:5000/slice/vims**
  - payload to forward from slice-mngr to the IA &rarr; null
  - response to forward from IA to slice-mngr &darr; 
@@ -47,7 +47,7 @@ The GTK receives the GET request from the slice-mngr and forwards it to the IA i
 The GTK receives the POSTrequest from the slice-mngr and forwards it to the IA in order to create the networks in each specified VIM in order to pass later on the IDs of the created networks to the MANO so it can stitch the new services instances to the right network.
 
  - IA reference: https://github.com/sonata-nfv/tng-sp-ia/wiki/RabbitMQ-API-Reference#create-networks-for-service-deployment
- - IA-MQRabbit Topic to subscribe: infrastructure.service.network.create
+ - IA-MQRabbit Topic to subscribe: **infrastructure.service.network.create**
  - internal request for the slice-mngr &rarr; action: **POST**, url:  **tng-gtk-sp:5000/slice/networks**
  - payload to forward from slice-mngr to the IA &darr; 
  ```json
@@ -88,7 +88,7 @@ The GTK receives the POSTrequest from the slice-mngr and forwards it to the IA i
 The GTK receives the DELETE request from the slice-mngr and forwards it to the IA in order to remove the networks in each specified VIM.
 
  - IA reference: https://github.com/sonata-nfv/tng-sp-ia/wiki/RabbitMQ-API-Reference#delete-networks-for-service-deployment
- - IA-MQRabbit Topic to subscribe: infrastructure.service.network.delete
+ - IA-MQRabbit Topic to subscribe: **infrastructure.service.network.delete**
  - internal request for the slice-mngr &rarr; action: **DELETE**, url:  **tng-gtk-sp:5000/slice/networks**
  - payload to forward from slice-mngr to the IA &darr; null
  ```json
@@ -115,7 +115,7 @@ The GTK receives the DELETE request from the slice-mngr and forwards it to the I
 The GTK receives the GET request from the slice-mngr and forwards it to the IA in order to get the latest infromation of all the registered WIMs in the Service Platform. With this information, slice-mngr can check if the VIMs where the NSs are placed can be interconnected through using the WIM-IA plugin.
 
  - IA reference: https://github.com/sonata-nfv/tng-sp-ia/wiki/RabbitMQ-API-Reference#list-wims
- - IA-MQRabbit Topic to subscribe: infrastructure.management.wan.list
+ - IA-MQRabbit Topic to subscribe: **infrastructure.management.wan.list**
  - internal request for the slice-mngr &rarr; action: **GET**, url:  **tng-gtk-sp:5000/slice/wims**
  - payload to forward from slice-mngr to the IA &rarr; null
  - response to forward from IA to slice-mngr &darr; 
@@ -149,7 +149,7 @@ The GTK receives the GET request from the slice-mngr and forwards it to the IA i
 The GTK receives the POST request from the slice-mngr and forwards it to the IA, so this last compoennt will create the WAN connections between VIMs to interconnect NS palced in different VIMs.
 
  - IA reference: https://github.com/sonata-nfv/tng-sp-ia/wiki/RabbitMQ-API-Reference#configure-wan-for-service-instance
- - IA-MQRabbit Topic to subscribe: infrastructure.service.wan.configure
+ - IA-MQRabbit Topic to subscribe: **infrastructure.service.wan.configure**
  - internal request for the slice-mngr &rarr; action: **POST**, url:  **tng-gtk-sp:5000/slice/wan-networks**
  - payload to forward from slice-mngr to the IA &darr;
  ```json
@@ -182,7 +182,7 @@ The GTK receives the POST request from the slice-mngr and forwards it to the IA,
 The GTK receives the DELETE request from the slice-mngr and forwards it to the IA in order to remove the WIM connections between VIMs.
 
  - IA reference: https://github.com/sonata-nfv/tng-sp-ia/wiki/RabbitMQ-API-Reference#deconfigure-wan-for-service-instance
- - IA-MQRabbit Topic to subscribe: infrastructure.service.wan.deconfigure
+ - IA-MQRabbit Topic to subscribe: **infrastructure.service.wan.deconfigure**
  - internal request for the slice-mngr &rarr; action: **DELETE**, url:  **tng-gtk-sp:5000/slice/wan-networks**
  - payload to forward from slice-mngr to the IA &darr; null
  ```json
