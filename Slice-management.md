@@ -14,7 +14,7 @@ The GTK receives the GET request from the slice-mngr and forwards it to the IA i
 
  - IA reference: https://github.com/sonata-nfv/tng-sp-ia/wiki/RabbitMQ-API-Reference#list-compute-vim
  - IA-MQRabbit Topic to subscribe: **infrastructure.management.compute.list**
- - internal request for the slice-mngr &rarr; action: **GET**, url:  **tng-gtk-sp:5000/slice/vims**
+ - internal request for the slice-mngr &rarr; action: **GET**, url:  **tng-gtk-sp:5000/slices/vims**
  - payload to forward from slice-mngr to the IA &rarr; null
  - response to forward from IA to slice-mngr &darr; 
  ```json
@@ -48,7 +48,7 @@ The GTK receives the POSTrequest from the slice-mngr and forwards it to the IA i
 
  - IA reference: https://github.com/sonata-nfv/tng-sp-ia/wiki/RabbitMQ-API-Reference#create-networks-for-service-deployment
  - IA-MQRabbit Topic to subscribe: **infrastructure.service.network.create**
- - internal request for the slice-mngr &rarr; action: **POST**, url:  **tng-gtk-sp:5000/slice/networks**
+ - internal request for the slice-mngr &rarr; action: **POST**, url:  **tng-gtk-sp:5000/slices/networks**
  - payload to forward from slice-mngr to the IA &darr; 
  ```json
 {
@@ -89,7 +89,7 @@ The GTK receives the DELETE request from the slice-mngr and forwards it to the I
 
  - IA reference: https://github.com/sonata-nfv/tng-sp-ia/wiki/RabbitMQ-API-Reference#delete-networks-for-service-deployment
  - IA-MQRabbit Topic to subscribe: **infrastructure.service.network.delete**
- - internal request for the slice-mngr &rarr; action: **DELETE**, url:  **tng-gtk-sp:5000/slice/networks**
+ - internal request for the slice-mngr &rarr; action: **DELETE**, url:  **tng-gtk-sp:5000/slices/networks**
  - payload to forward from slice-mngr to the IA &darr; null
  ```json
 {
@@ -116,7 +116,7 @@ The GTK receives the GET request from the slice-mngr and forwards it to the IA i
 
  - IA reference: https://github.com/sonata-nfv/tng-sp-ia/wiki/RabbitMQ-API-Reference#list-wims
  - IA-MQRabbit Topic to subscribe: **infrastructure.management.wan.list**
- - internal request for the slice-mngr &rarr; action: **GET**, url:  **tng-gtk-sp:5000/slice/wims**
+ - internal request for the slice-mngr &rarr; action: **GET**, url:  **tng-gtk-sp:5000/slices/wims**
  - payload to forward from slice-mngr to the IA &rarr; null
  - response to forward from IA to slice-mngr &darr; 
  ```json
@@ -150,7 +150,7 @@ The GTK receives the POST request from the slice-mngr and forwards it to the IA,
 
  - IA reference: https://github.com/sonata-nfv/tng-sp-ia/wiki/RabbitMQ-API-Reference#configure-wan-for-service-instance
  - IA-MQRabbit Topic to subscribe: **infrastructure.service.wan.configure**
- - internal request for the slice-mngr &rarr; action: **POST**, url:  **tng-gtk-sp:5000/slice/wan-networks**
+ - internal request for the slice-mngr &rarr; action: **POST**, url:  **tng-gtk-sp:5000/slices/wan-networks**
  - payload to forward from slice-mngr to the IA &darr;
  ```json
 {
@@ -183,7 +183,7 @@ The GTK receives the DELETE request from the slice-mngr and forwards it to the I
 
  - IA reference: https://github.com/sonata-nfv/tng-sp-ia/wiki/RabbitMQ-API-Reference#deconfigure-wan-for-service-instance
  - IA-MQRabbit Topic to subscribe: **infrastructure.service.wan.deconfigure**
- - internal request for the slice-mngr &rarr; action: **DELETE**, url:  **tng-gtk-sp:5000/slice/wan-networks**
+ - internal request for the slice-mngr &rarr; action: **DELETE**, url:  **tng-gtk-sp:5000/slices/wan-networks**
  - payload to forward from slice-mngr to the IA &darr;
  ```json
 {
